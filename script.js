@@ -5,6 +5,8 @@
 /* ── Page tab switch (global — called from onclick in HTML) ── */
 var SECTION_MAP_G = {
   home:'home', disciplines:'home', about:'home', testimonials:'home',
+  'home-classes':'home', 'home-schedule':'home', 'home-coach':'home',
+  'home-prices':'home', 'free-class':'home', 'home-visit':'home',
   programs:'programs',
   schedule:'schedule', pricing:'schedule',
   gallery:'gallery',
@@ -76,6 +78,8 @@ function switchSchedTab(panelId) {
   var SECTION_MAP = {
     home: 'home', disciplines: 'home', about: 'home',
     testimonials: 'home',
+    'home-classes': 'home', 'home-schedule': 'home', 'home-coach': 'home',
+    'home-prices': 'home', 'free-class': 'home', 'home-visit': 'home',
     programs: 'programs',
     schedule: 'schedule', pricing: 'schedule',
     gallery: 'gallery',
@@ -545,3 +549,114 @@ document.querySelectorAll('.shop-card').forEach(function(card) {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); }
   });
 });
+
+/* ── Homepage (v3): in-page scroll links + weekly schedule ── */
+(function () {
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function scrollToId(id) {
+    var el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  }
+  document.querySelectorAll('[data-scroll]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      scrollToId(a.getAttribute('data-scroll'));
+    });
+  });
+  /* Deep link such as /#home-schedule: the page switch scrolls to top, so scroll after it */
+  var hash = location.hash.replace('#', '');
+  if (hash.indexOf('home-') === 0 || hash === 'free-class') {
+    setTimeout(function () { scrollToId(hash); }, 50);
+  }
+
+  var daysEl = document.getElementById('hDays');
+  var listEl = document.getElementById('hClasses');
+  if (!daysEl || !listEl) return;
+
+  /* Pembroke Pines weekly schedule — keep in sync with the Schedule & Pricing page */
+  var WEEK = [
+    ['Mon', [
+      ['10:00 AM', 'MMA Drills', 'Adults'],
+      ['4:00 PM', 'Youth Jiu-Jitsu, ages 4–6', 'Kids'],
+      ['4:00 PM', 'Youth Jiu-Jitsu, ages 7–12', 'Kids'],
+      ['5:00 PM', 'Youth Jiu-Jitsu, ages 7–12', 'Kids'],
+      ['6:00 PM', 'No-Gi Jiu-Jitsu Fundamentals', 'Adults'],
+      ['6:00 PM', 'Wrestling', 'Adults'],
+      ['7:00 PM', 'Gi Jiu-Jitsu', 'Adults'],
+      ['7:00 PM', 'Kickboxing', 'Adults'],
+      ['8:00 PM', 'Boxing', 'Adults']
+    ]],
+    ['Tue', [
+      ['6:00 AM', 'No-Gi Jiu-Jitsu, all levels', 'Adults'],
+      ['10:00 AM', 'No-Gi Jiu-Jitsu, all levels', 'Adults'],
+      ['11:00 AM', 'Kickboxing', 'Adults'],
+      ['4:00 PM', 'Youth Kickboxing, ages 4–6', 'Kids'],
+      ['5:00 PM', 'Youth Kickboxing, ages 7–12', 'Kids'],
+      ['6:00 PM', 'Kickboxing', 'Adults'],
+      ['6:00 PM', 'Self-Defense', 'Teens'],
+      ['7:00 PM', 'No-Gi Jiu-Jitsu, all levels', 'Adults']
+    ]],
+    ['Wed', [
+      ['6:00 AM', 'No-Gi Jiu-Jitsu, all levels', 'Adults'],
+      ['10:00 AM', 'Wrestling', 'Adults'],
+      ['4:00 PM', 'Youth Jiu-Jitsu, ages 4–6', 'Kids'],
+      ['4:00 PM', 'Youth Jiu-Jitsu, ages 7–12', 'Kids'],
+      ['5:00 PM', 'Youth Jiu-Jitsu, ages 7–12', 'Kids'],
+      ['6:00 PM', 'Gi Jiu-Jitsu', 'Adults'],
+      ['6:00 PM', 'Kickboxing', 'Adults'],
+      ['7:00 PM', 'No-Gi Jiu-Jitsu Fundamentals', 'Adults'],
+      ['7:00 PM', 'Boxing', 'Adults'],
+      ['8:00 PM', 'MMA Drills', 'Adults']
+    ]],
+    ['Thu', [
+      ['6:00 AM', 'No-Gi Jiu-Jitsu, all levels', 'Adults'],
+      ['10:00 AM', 'No-Gi Jiu-Jitsu, all levels', 'Adults'],
+      ['11:00 AM', 'Kickboxing', 'Adults'],
+      ['4:00 PM', 'Youth Kickboxing, ages 4–6', 'Kids'],
+      ['5:00 PM', 'Youth Kickboxing, ages 7–12', 'Kids'],
+      ['6:00 PM', 'Kickboxing', 'Adults'],
+      ['6:00 PM', 'Self-Defense', 'Teens'],
+      ['7:00 PM', 'No-Gi Jiu-Jitsu, all levels', 'Adults']
+    ]],
+    ['Fri', [
+      ['5:30 PM', 'Youth MMA', 'Kids'],
+      ['6:30 PM', 'MMA Drills', 'Adults']
+    ]],
+    ['Sat', [
+      ['10:00 AM', 'No-Gi Jiu-Jitsu Fundamentals', 'Adults'],
+      ['11:00 AM', 'Open Mat', 'Everyone']
+    ]]
+  ];
+
+  function render(dayIndex) {
+    Array.prototype.forEach.call(daysEl.children, function (b, i) {
+      b.setAttribute('aria-pressed', i === dayIndex ? 'true' : 'false');
+    });
+    listEl.innerHTML = '';
+    WEEK[dayIndex][1].forEach(function (row) {
+      var li = document.createElement('li');
+      ['t', 'n', 'w'].forEach(function (cls, i) {
+        var span = document.createElement('span');
+        span.className = cls;
+        span.textContent = row[i];
+        li.appendChild(span);
+      });
+      listEl.appendChild(li);
+    });
+  }
+
+  WEEK.forEach(function (day, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'h-day';
+    b.textContent = day[0];
+    b.addEventListener('click', function () { render(i); });
+    daysEl.appendChild(b);
+  });
+
+  /* Open on today (Sunday shows Monday) */
+  var today = new Date().getDay();          /* 0 = Sun … 6 = Sat */
+  render(today === 0 ? 0 : today - 1);
+})();

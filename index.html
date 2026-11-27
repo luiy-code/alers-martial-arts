@@ -6,10 +6,10 @@
   <meta name="description" content="Alers Martial Arts — Premier BJJ, MMA & Striking gym in Pembroke Pines & Miramar, FL. Kids, teen, and adult programs. Summer Camp Ages 5-12. Best of Pembroke Pines 2023. Free trial class!">
   <meta name="keywords" content="BJJ Pembroke Pines, MMA gym Pembroke Pines, kids martial arts Pembroke Pines, Brazilian Jiu-Jitsu, kickboxing, martial arts Miramar FL, kids summer camp Miramar, youth martial arts Broward">
   <title>Alers Martial Arts | BJJ · MMA · Striking | Pembroke Pines & Miramar, FL</title>
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,700..900&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -30,10 +30,7 @@
   <div class="container nav-container">
     <a href="#home" class="logo" aria-label="Alers Martial Arts Home">
       <img src="logo.png?v=2" alt="AMA Mascot Logo" class="nav-logo-img" onerror="this.style.display='none'">
-      <div class="logo-text-wrap">
-        <span class="logo-text">AMA</span>
-        <span class="logo-sub">Alers Martial Arts</span>
-      </div>
+      <span class="logo-word">Alers <span>Martial Arts</span></span>
     </a>
     <button class="mobile-menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -55,148 +52,213 @@
 <!-- ══════════════════════════════════════════════════════════
      TAB PANE: HOME
 ═══════════════════════════════════════════════════════════ -->
-<div class="page-section active" data-page="home">
+<div class="page-section active home-v3" data-page="home">
 
 <!-- ===== HERO ============================================== -->
-<section class="hero" id="home">
-  <div class="hero-fighter"></div>
-  <div class="hero-glow-red"></div>
-  <div class="hero-glow-gold"></div>
-  <div class="hero-slash"></div>
-  <div class="hero-content container">
-    <div class="badge-award">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-      Best of Pembroke Pines 2023
-    </div>
-    <div class="hero-logo-wrap">
-      <img src="logo.png?v=2" alt="Alers Martial Arts Logo" class="hero-logo-img">
-    </div>
-    <div class="hero-beginner-badge">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-      Beginner Friendly · All Levels Welcome
-    </div>
-    <h1 class="hero-title">
-      Train Like a Beast.<br>
-      <span class="accent-red">Fight Like a Champion.</span>
+<section class="h-hero" id="home">
+  <img class="h-hero-img" src="hero-bg.webp" alt="" aria-hidden="true">
+  <div class="h-hero-scrim" aria-hidden="true"></div>
+  <div class="h-wrap h-hero-body">
+    <p class="h-eyebrow h-rise" style="animation-delay:100ms"><span class="h-bar" aria-hidden="true"></span>Pembroke Pines &amp; Miramar, FL</p>
+    <h1 class="h-hero-title">
+      <span class="h-line"><span class="h-line-in" style="animation-delay:180ms">Jiu-Jitsu.</span></span>
+      <span class="h-line"><span class="h-line-in" style="animation-delay:260ms">Kickboxing.</span></span>
+      <span class="h-line"><span class="h-line-in h-red" style="animation-delay:340ms">MMA.</span></span>
     </h1>
-    <p class="hero-subtitle">Elite BJJ, MMA, Striking &amp; Fitness for kids, teens &amp; adults. Family-owned. Champion-coached. Pembroke Pines &amp; Miramar, FL.</p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn btn-primary btn-lg" onclick="switchPage('contact');return false;">Get Your Free Trial Class</a>
-      <a href="https://alersmartialarts.sites.zenplanner.com" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Book a Class</a>
-      <a href="#programs" class="btn btn-ghost btn-lg">Explore Programs</a>
+    <p class="h-hero-sub h-rise" style="animation-delay:480ms">A family-run fight gym led by a BJJ black belt with 20 pro fights. Classes for kids from age 4, teens and adults. Beginners welcome in every class.</p>
+    <div class="h-btns h-rise" style="animation-delay:560ms">
+      <a class="h-btn h-btn-red" href="#free-class" data-scroll="free-class">Claim your free class</a>
+      <a class="h-btn h-btn-ghost" href="#home-schedule" data-scroll="home-schedule">View schedule</a>
     </div>
   </div>
-  <a href="#disciplines" class="hero-scroll" aria-label="Scroll down">
-    <span>Scroll</span>
-    <div class="scroll-line"></div>
-  </a>
+  <dl class="h-facts h-rise" style="animation-delay:680ms">
+    <div class="h-wrap h-facts-grid">
+      <div><dt>Voted</dt><dd>Best of Pembroke Pines 2023</dd></div>
+      <div><dt>Classes</dt><dd>Mornings &amp; evenings, Mon–Sat</dd></div>
+      <div><dt>Kids</dt><dd>Programs from age 4</dd></div>
+      <div><dt>Call</dt><dd><a href="tel:9543030527">954-303-0527</a></dd></div>
+    </div>
+  </dl>
 </section>
 
-<!-- ===== DISCIPLINES ======================================= -->
-<div class="disciplines" id="disciplines">
-  <div class="disciplines-grid">
-    <div class="discipline-card">
-      <div class="d-badge d-bjj">BJJ</div>
-      <h3>Brazilian Jiu-Jitsu</h3>
-      <p>World-class ground grappling from a BJJ Black Belt with 15+ years of teaching.</p>
-    </div>
-    <div class="discipline-card">
-      <div class="d-badge d-mma">MMA</div>
-      <h3>MMA Training</h3>
-      <p>Complete mixed martial arts system taught by a 20-fight professional fighter.</p>
-    </div>
-    <div class="discipline-card">
-      <div class="d-badge d-kb">KB</div>
-      <h3>Striking &amp; Fitness</h3>
-      <p>Muay Thai, Kickboxing &amp; Boxing — for fitness, confidence, and real self-defense.</p>
-    </div>
-    <div class="discipline-card">
-      <div class="d-badge d-youth">YOUTH</div>
-      <h3>Kids &amp; Teens</h3>
-      <p>Safe, structured martial arts for ages 4–17. Building champions inside and out.</p>
-    </div>
+<!-- ===== SIGN BAND (marquee) =============================== -->
+<div class="h-band">
+  <div class="h-marquee">
+    <p>Jiu-Jitsu ★ Kickboxing ★ MMA ★ Muay Thai ★ Boxing ★ Wrestling ★ Kids ★ Self-Defense ★ </p>
+    <p aria-hidden="true">Jiu-Jitsu ★ Kickboxing ★ MMA ★ Muay Thai ★ Boxing ★ Wrestling ★ Kids ★ Self-Defense ★ </p>
+    <p aria-hidden="true">Jiu-Jitsu ★ Kickboxing ★ MMA ★ Muay Thai ★ Boxing ★ Wrestling ★ Kids ★ Self-Defense ★ </p>
+    <p aria-hidden="true">Jiu-Jitsu ★ Kickboxing ★ MMA ★ Muay Thai ★ Boxing ★ Wrestling ★ Kids ★ Self-Defense ★ </p>
   </div>
 </div>
 
-<!-- ===== ABOUT ============================================= -->
-<section class="about" id="about">
-  <div class="container about-wrap">
-    <div class="about-media">
-      <img src="gym-storefront.jpg" alt="Alers Martial Arts storefront in Pembroke Pines" class="about-ph about-img">
-      <div class="about-award" aria-label="Best of Pembroke Pines 2023">
-        <span class="aw-year">2023</span>
-        <span class="aw-line">Best of</span>
-        <span class="aw-line">Pembroke Pines</span>
-      </div>
-      <div class="about-bar"></div>
+<!-- ===== PROGRAMS ========================================== -->
+<section class="h-wrap h-section" id="home-classes">
+  <div class="h-head h-reveal">
+    <div>
+      <p class="h-eyebrow h-eyebrow-sm"><span class="h-bar" aria-hidden="true"></span>Programs</p>
+      <h2 class="h-title">Pick your fight</h2>
     </div>
-    <div class="about-content">
-      <span class="label">Our Philosophy</span>
-      <h2 class="section-title">More Than a Gym.<br><span class="accent-gold">A Family. A Legacy.</span></h2>
-      <p>At Alers Martial Arts, we believe martial arts transforms lives — not just bodies. Founded by professional fighter Jim Alers and his wife Melisa, AMA has been the premier martial arts destination in Pembroke Pines for over 15 years.</p>
-      <p>From your very first class to the competition mat, our coaches bring out the champion in every student — regardless of age, experience, or fitness level.</p>
-      <ul class="checklist">
-        <li><span class="chk"></span> BJJ Black Belt instruction</li>
-        <li><span class="chk"></span> Professional MMA competition experience</li>
-        <li><span class="chk"></span> Safe, family-friendly environment</li>
-        <li><span class="chk"></span> Flexible schedules for all lifestyles</li>
-        <li><span class="chk"></span> Award-winning coaching staff</li>
-      </ul>
-      <div class="about-btns">
-        <a href="#contact" class="btn btn-primary" onclick="switchPage('contact');return false;">Start Your Free Trial</a>
-        <a href="#programs" class="btn btn-ghost" onclick="switchPage('programs');return false;">View All Programs</a>
+    <p class="h-muted">Train one discipline or all of them. The Unlimited plan gets you into every adult class on the schedule.</p>
+  </div>
+  <div class="h-tiles">
+    <article class="h-tile h-reveal">
+      <div class="h-tile-img"><img src="ama-gal-bjj2.webp" alt="Two students grappling on the mat" loading="lazy"></div>
+      <div class="h-tile-body">
+        <div class="h-tile-meta"><span class="h-num">01</span><span>Adults</span></div>
+        <h3>Brazilian Jiu-Jitsu</h3>
+        <p>Gi and no-gi. Start in fundamentals, move up to all-levels. Open mat Saturday mornings.</p>
       </div>
+    </article>
+    <article class="h-tile h-reveal">
+      <div class="h-tile-img"><img src="ama-gal-striking.jpg" alt="Striking practice on pads" loading="lazy"></div>
+      <div class="h-tile-body">
+        <div class="h-tile-meta"><span class="h-num">02</span><span>Adults</span></div>
+        <h3>Kickboxing &amp; Boxing</h3>
+        <p>Pads, bag work and conditioning, with Muay Thai in the mix. Morning and evening classes.</p>
+      </div>
+    </article>
+    <article class="h-tile h-reveal">
+      <div class="h-tile-img"><img src="gal-competition.webp" alt="An Alers fighter walking out at a competition" loading="lazy" style="object-position:50% 25%"></div>
+      <div class="h-tile-body">
+        <div class="h-tile-meta"><span class="h-num">03</span><span>Adults</span></div>
+        <h3>MMA &amp; Wrestling</h3>
+        <p>Striking, wrestling and grappling put together by a coach who has fought in the cage.</p>
+      </div>
+    </article>
+    <article class="h-tile h-reveal">
+      <div class="h-tile-img"><img src="ama-gal-kids.jpg" alt="Kids in gis sitting on the mat during class" loading="lazy"></div>
+      <div class="h-tile-body">
+        <div class="h-tile-meta"><span class="h-num">04</span><span>Ages 4–12</span></div>
+        <h3>Kids</h3>
+        <p>Jiu-jitsu Mon &amp; Wed, kickboxing Tue &amp; Thu, youth MMA Fri. Afternoons, right after school.</p>
+      </div>
+    </article>
+    <article class="h-tile h-reveal">
+      <div class="h-tile-img"><img src="gal-teens-class.jpg" alt="Teens training together" loading="lazy"></div>
+      <div class="h-tile-body">
+        <div class="h-tile-meta"><span class="h-num">05</span><span>Ages 13–17</span></div>
+        <h3>Teens</h3>
+        <p>Self-defense on Tuesday and Thursday at 6 PM, built for teenagers and taught at their level.</p>
+      </div>
+    </article>
+    <article class="h-tile h-reveal">
+      <div class="h-tile-img"><img src="ama-gal-fitness.webp" alt="Conditioning work during a fitness class" loading="lazy"></div>
+      <div class="h-tile-body">
+        <div class="h-tile-meta"><span class="h-num">06</span><span>All levels</span></div>
+        <h3>Fitness</h3>
+        <p>Martial arts conditioning without the sparring: circuits, cardio and bag work. No fight experience needed.</p>
+      </div>
+    </article>
+  </div>
+  <p class="h-more"><a class="h-link" href="#programs" onclick="switchPage('programs');return false;">See every program in detail</a></p>
+</section>
+
+<!-- ===== SCHEDULE ========================================== -->
+<section class="h-band-dark" id="home-schedule">
+  <div class="h-wrap h-section h-split">
+    <div class="h-split-side h-reveal">
+      <p class="h-eyebrow h-eyebrow-sm"><span class="h-bar" aria-hidden="true"></span>Schedule</p>
+      <h2 class="h-title">This week</h2>
+      <p class="h-muted">Pembroke Pines. Every class is open to beginners. Pick a day to see what's on.</p>
+      <a class="h-link" href="https://alersmartialarts.sites.zenplanner.com" target="_blank" rel="noopener">Members: book on Zen Planner</a>
+      <a class="h-link" href="#schedule" onclick="switchPage('schedule');return false;">Full schedule, including Miramar</a>
+    </div>
+    <div class="h-split-main">
+      <div class="h-days" role="group" aria-label="Pick a day" id="hDays"></div>
+      <ol class="h-classes" id="hClasses" aria-live="polite"></ol>
     </div>
   </div>
 </section>
 
+<!-- ===== HEAD COACH ======================================== -->
+<section class="h-wrap h-section h-coach" id="home-coach">
+  <div class="h-coach-img h-wipe">
+    <img src="jim-alers.png" alt="Head coach Jim Alers, arms crossed, in an Alers Martial Arts shirt" loading="lazy">
+    <span class="h-coach-bar" aria-hidden="true"></span>
+  </div>
+  <div class="h-coach-body h-reveal">
+    <p class="h-eyebrow h-eyebrow-sm"><span class="h-bar" aria-hidden="true"></span>Head coach</p>
+    <h2 class="h-title h-title-xl">Jim “The Beast” Alers</h2>
+    <p class="h-muted">Jim opened AMA with his wife, Melisa, who coaches the kids program. Together they lead a team of coaches for kickboxing, jiu-jitsu, MMA and the kids classes.</p>
+    <dl class="h-stats">
+      <div><dt>20</dt><dd>Pro MMA fights</dd></div>
+      <div><dt>4–1</dt><dd>Bare-knuckle record</dd></div>
+      <div><dt>Black</dt><dd>Belt in Brazilian Jiu-Jitsu</dd></div>
+      <div><dt>UCF</dt><dd>Graduate</dd></div>
+    </dl>
+    <a class="h-link h-link-caps" href="#coaches" onclick="switchPage('coaches');return false;">Meet all the coaches</a>
+  </div>
+</section>
 
-<!-- ===== TESTIMONIALS ====================================== -->
-<section class="testimonials" id="testimonials">
-  <div class="container">
-    <span class="label">Member Reviews</span>
-    <h2 class="section-title">Real Results. <span class="accent-red">Real Stories.</span></h2>
-    <div class="t-grid">
-      <article class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <blockquote>
-          <p>"My son has been training here for 2 years and the transformation in his confidence and discipline has been remarkable. Coach Jim and the entire team are incredible."</p>
-        </blockquote>
-        <div class="t-reviewer">
-          <div class="t-avatar">M</div>
-          <div><span class="t-name">Maria G.</span><span class="t-role">Kids Program Parent</span></div>
-        </div>
+<!-- ===== PRICES ============================================ -->
+<section class="h-band-dark" id="home-prices">
+  <div class="h-wrap h-section">
+    <div class="h-head h-reveal">
+      <div>
+        <p class="h-eyebrow h-eyebrow-sm"><span class="h-bar" aria-hidden="true"></span>Membership</p>
+        <h2 class="h-title">Prices</h2>
+      </div>
+      <p class="h-muted">No contracts, cancel any time. A one-time $99 registration covers your starter gear kit and a gym shirt.</p>
+    </div>
+    <div class="h-prices">
+      <article class="h-price h-reveal">
+        <h3>Kickboxing or Jiu-Jitsu</h3>
+        <p class="h-muted">One discipline, every class of it.</p>
+        <p class="h-amount"><span>$165</span> / month</p>
+        <ul>
+          <li><span>6 months up front</span><strong>$825 <em>· save $165</em></strong></li>
+          <li><span>12 months up front</span><strong>$1,650 <em>· save $330</em></strong></li>
+        </ul>
+        <a class="h-btn h-btn-ghost" href="https://alersmartialarts.sites.zenplanner.com" target="_blank" rel="noopener">Join</a>
       </article>
-      <article class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <blockquote>
-          <p>"Best BJJ gym in South Florida, hands down. Jim's technical knowledge is elite and the community here is like no other. I've trained at many gyms — this is home."</p>
-        </blockquote>
-        <div class="t-reviewer">
-          <div class="t-avatar">D</div>
-          <div><span class="t-name">David R.</span><span class="t-role">Adult BJJ — 3 Years</span></div>
-        </div>
-      </article>
-      <article class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <blockquote>
-          <p>"Started kickboxing 6 months ago with zero experience. Lost 30 lbs and feel stronger than ever. The coaches push you but always in the best way possible."</p>
-        </blockquote>
-        <div class="t-reviewer">
-          <div class="t-avatar">J</div>
-          <div><span class="t-name">Jennifer L.</span><span class="t-role">Kickboxing Member</span></div>
-        </div>
+      <article class="h-price h-price-top h-reveal">
+        <div class="h-price-hd"><h3>Unlimited</h3><span class="h-tag">All classes</span></div>
+        <p class="h-muted">Every adult class on the schedule.</p>
+        <p class="h-amount"><span>$185</span> / month</p>
+        <ul>
+          <li><span>6 months up front</span><strong>$925 <em>· save $185</em></strong></li>
+          <li><span>12 months up front</span><strong>$1,850 <em>· save $370</em></strong></li>
+        </ul>
+        <a class="h-btn h-btn-red" href="https://alersmartialarts.sites.zenplanner.com" target="_blank" rel="noopener">Join unlimited</a>
       </article>
     </div>
-    <div class="g-block">
-      <div class="g-inner">
-        <div class="g-logo">G</div>
-        <div>
-          <div class="g-stars">★★★★★</div>
-          <div class="g-score">4.9 / 5 on Google Reviews</div>
-          <div class="g-sub">See all reviews on Google</div>
-        </div>
-      </div>
+    <p class="h-note">Questions about kids or family pricing? Call <a href="tel:9543030527">954-303-0527</a>.</p>
+  </div>
+</section>
+
+<!-- ===== FREE CLASS ======================================== -->
+<section class="h-cta" id="free-class">
+  <div class="h-wrap h-cta-inner">
+    <div class="h-cta-text h-reveal">
+      <h2>First class<br>is on us.</h2>
+      <p>Pick a class from the schedule and come try it. No experience needed.</p>
+    </div>
+    <div class="h-cta-btns">
+      <a class="h-btn h-btn-black" href="#contact" onclick="switchPage('contact');return false;">Book your free class</a>
+      <a class="h-btn h-btn-outline-w" href="tel:9543030527">Call 954-303-0527</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCATIONS ========================================= -->
+<section class="h-wrap h-section h-visit" id="home-visit">
+  <img class="h-visit-img h-wipe" src="gym-storefront.jpg" alt="The Alers Martial Arts storefront, unit 108, with red signs for Jiu-Jitsu, Kickboxing and MMA" loading="lazy">
+  <div class="h-visit-body h-reveal">
+    <p class="h-eyebrow h-eyebrow-sm"><span class="h-bar" aria-hidden="true"></span>Locations</p>
+    <h2 class="h-title">Come train</h2>
+    <div class="h-loc">
+      <h3>Pembroke Pines</h3>
+      <p>911 NW 209th Ave, Suite 108<br>Pembroke Pines, FL 33029</p>
+      <a class="h-link h-link-caps" href="https://www.google.com/maps/search/?api=1&amp;query=911+NW+209th+Ave+Suite+108+Pembroke+Pines+FL+33029" target="_blank" rel="noopener">Directions</a>
+    </div>
+    <div class="h-loc">
+      <h3>Miramar</h3>
+      <p>15620 SW 29th St #201<br>Miramar, FL 33027</p>
+      <a class="h-link h-link-caps" href="https://www.google.com/maps/search/?api=1&amp;query=15620+SW+29th+St+201+Miramar+FL+33027" target="_blank" rel="noopener">Directions</a>
+    </div>
+    <div class="h-loc">
+      <h3>Call or email</h3>
+      <p><a href="tel:9543030527">954-303-0527</a><br><a href="mailto:MMAPines@gmail.com">MMAPines@gmail.com</a></p>
     </div>
   </div>
 </section>
@@ -1186,7 +1248,7 @@
 
     <div class="contact-grid">
       <div class="info-wrap">
-        <p style="font-family:var(--font-h);font-size:1.6rem;letter-spacing:.03em;margin-bottom:1.5rem;">Find Us</p>
+        <p style="font-family:var(--font-h);font-stretch:62%;font-weight:900;font-style:italic;text-transform:uppercase;font-size:1.6rem;letter-spacing:.03em;margin-bottom:1.5rem;">Find Us</p>
         <div class="c-item">
           <span class="c-icon">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
@@ -1776,6 +1838,6 @@
   </div>
 </div>
 
-<script src="script.js?v=15"></script>
+<script src="script.js?v=16"></script>
 </body>
 </html>
